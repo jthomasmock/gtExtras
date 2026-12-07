@@ -115,7 +115,7 @@ gt_merge_stack <- function(gt_object, col1, col2, palette = c("black", "grey"), 
 #'    gt_merge_stack_color(value, color_by)
 #' ```
 #' @section Figures:
-#' \if{html}{\figure{merge-stack-color.png}{options: style="width:500px;"}}
+#' \if{html}{\figure{merge-stack-color.png}{options: style="width:200px;"}}
 #'
 #' @family Utilities
 
